@@ -167,7 +167,7 @@ main {
 
 .hero-phone {
   grid-column: 1 / -1;
-  justify-self: end;
+  justify-self: start;
   display: inline-flex;
   align-items: center;
   min-height: 44px;

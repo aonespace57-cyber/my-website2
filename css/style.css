@@ -152,14 +152,22 @@ main {
 }
 
 .hero-actions {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: fit-content;
+  max-width: 100%;
   align-items: center;
-  flex-wrap: wrap;
   gap: 14px;
   margin-top: 32px;
 }
 
+.hero-actions .button {
+  min-width: 0;
+}
+
 .hero-phone {
+  grid-column: 1 / -1;
+  justify-self: end;
   display: inline-flex;
   align-items: center;
   min-height: 44px;

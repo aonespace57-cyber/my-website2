@@ -153,9 +153,26 @@ main {
 
 .hero-actions {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 14px;
   margin-top: 32px;
+}
+
+.hero-phone {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.hero-phone:hover,
+.hero-phone:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 .button {
